@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Layout Lab</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f5f7fa;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin-top: 10px;
+            opacity: 0.8;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            background: white;
+            padding: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            padding: 8px 15px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #2a5298;
+            color: white;
+        }
+
+        /* SECTION */
+        .section {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .section h2 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        /* BOXES */
+        .boxes {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            width: 200px;
+            padding: 25px;
+            border-radius: 15px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* COLORS */
+        .float { background: #ff6b6b; }
+        .flex { background: #4ecdc4; }
+        .grid { background: #1a535c; }
+
+        /* SLIDE EFFECT */
+        .box::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.2);
+            top: 0;
+            left: -100%;
+            transition: 0.4s;
+        }
+
+        .box:hover::before {
+            left: 100%;
+        }
+
+        .box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Web Technologies Layout Lab</h1>
+    <p>Modern CSS Layout Techniques</p>
+</header>
+
+<nav>
+    <a href="style/layouts/magazine-float.html">Magazine</a>
+    <a href="style/layouts/holy-grail-comparison.html">Holy Grail</a>
+    <a href="style/layouts/dashboard-grid.html">Dashboard</a>
+    <a href="style/layouts/portfolio-mixed.html">Portfolio</a>
+    <a href="style/layouts/responsive-demo.html">Responsive</a>
+</nav>
+
+<div class="section">
+    <h2>Layout Demonstrations</h2>
+
+    <div class="boxes">
+        <div class="box float">Float Layout</div>
+        <div class="box flex">Flexbox Layout</div>
+        <div class="box grid">Grid Layout</div>
+    </div>
+</div>
+
+<footer>
+    <p>Web Technologies Lab Task Assignment 05 & 06</p>
+</footer>
+
+</body>
+</html>

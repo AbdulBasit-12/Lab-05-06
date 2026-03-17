@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Holy Grail Layout</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f6f8;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    h2 {
+      margin-top: 30px;
+    }
+
+    .flexbox, .grid {
+      margin-top: 15px;
+      padding: 15px;
+      border-radius: 12px;
+    }
+
+    /* FLEXBOX */
+    .flexbox {
+      display: flex;
+      gap: 10px;
+    }
+
+    .flexbox div {
+      padding: 20px;
+      border-radius: 10px;
+      color: white;
+      flex: 1;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: 0.4s;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 10px;
+    }
+
+    .grid div {
+      padding: 20px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: 0.4s;
+    }
+
+    /* COLORS */
+    .left { background: #6c5ce7; }
+    .main { background: #00b894; }
+    .right { background: #fd79a8; }
+
+    .g-left { background: #0984e3; }
+    .g-main { background: #00cec9; }
+    .g-right { background: #e17055; }
+
+    /* HOVER EFFECT */
+    .flexbox div:hover,
+    .grid div:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+    }
+
+    /* SLIDE SHINE EFFECT */
+    .flexbox div::before,
+    .grid div::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(255,255,255,0.2);
+      top: 0;
+      left: -100%;
+      transition: 0.4s;
+    }
+
+    .flexbox div:hover::before,
+    .grid div:hover::before {
+      left: 100%;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1>Holy Grail Layout</h1>
+
+<h2>Flexbox Layout</h2>
+<div class="flexbox">
+  <div class="left">Left Sidebar</div>
+  <div class="main">Main Content</div>
+  <div class="right">Right Sidebar</div>
+</div>
+
+<h2>Grid Layout</h2>
+<div class="grid">
+  <div class="g-left">Left Sidebar</div>
+  <div class="g-main">Main Content</div>
+  <div class="g-right">Right Sidebar</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Magazine Layout</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 20px;
+      background: #f5f7fa;
+    }
+
+    h1 {
+      color: #2c3e50;
+    }
+
+    .container {
+      overflow: hidden;
+    }
+
+    .main {
+      width: 65%;
+      float: left;
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .sidebar {
+      width: 30%;
+      float: right;
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .card {
+      background: #ecf0f1;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background: #d0e6ff;
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>📰 Magazine Layout</h1>
+
+<div class="container">
+
+  <div class="main">
+    <h2>Main Article</h2>
+    <p>Latest tech trends, AI updates aur web development news yahan show ho rahi hain.</p>
+  </div>
+
+  <div class="sidebar">
+    <h3>Latest News</h3>
+
+    <div class="card">🔥 AI tools are changing the future</div>
+    <div class="card">💻 Web development demand increased</div>
+    <div class="card">📱 New mobile technology released</div>
+
+    <h3>Trending Topics</h3>
+
+    <div class="card">#AI</div>
+    <div class="card">#WebDevelopment</div>
+    <div class="card">#CyberSecurity</div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f4f6f8;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin: 0;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: #34495e;
+      color: white;
+      padding: 15px;
+    }
+
+    .sidebar div {
+      padding: 10px;
+      margin: 10px 0;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .sidebar div:hover {
+      background: #1abc9c;
+    }
+
+    /* Content */
+    .content {
+      padding: 20px;
+    }
+
+    .box {
+      display: none;
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #2c3e50;
+      color: white;
+    }
+  </style>
+
+  <script>
+    function showData(id) {
+      var all = document.getElementsByClassName("box");
+      for (var i = 0; i < all.length; i++) {
+        all[i].style.display = "none";
+      }
+      document.getElementById(id).style.display = "block";
+    }
+  </script>
+
+</head>
+
+<body>
+
+<h1>📊 Admin Dashboard</h1>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div onclick="showData('users')">👤 Users</div>
+    <div onclick="showData('orders')">📦 Orders</div>
+    <div onclick="showData('revenue')">💰 Revenue</div>
+    <div onclick="showData('analytics')">📈 Analytics</div>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <!-- Users -->
+    <div id="users" class="box">
+      <h2>Users</h2>
+      <table>
+        <tr><th>Name</th><th>Email</th></tr>
+        <tr><td>Ali</td><td>ali@gmail.com</td></tr>
+        <tr><td>Ahmed</td><td>ahmed@gmail.com</td></tr>
+        <tr><td>Usman</td><td>usman@gmail.com</td></tr>
+      </table>
+    </div>
+
+    <!-- Orders -->
+    <div id="orders" class="box">
+      <h2>Orders</h2>
+      <table>
+        <tr><th>Order ID</th><th>Product</th><th>Status</th></tr>
+        <tr><td>101</td><td>Laptop</td><td>Delivered</td></tr>
+        <tr><td>102</td><td>Mobile</td><td>Pending</td></tr>
+        <tr><td>103</td><td>Headphones</td><td>Shipped</td></tr>
+      </table>
+    </div>
+
+    <!-- Revenue -->
+    <div id="revenue" class="box">
+      <h2>Revenue</h2>
+      <p>Total Revenue: <b>Rs. 250,000</b></p>
+      <p>Monthly Revenue: <b>Rs. 50,000</b></p>
+    </div>
+
+    <!-- Analytics -->
+    <div id="analytics" class="box">
+      <h2>Analytics</h2>
+      <p>👥 Visitors: 1200</p>
+      <p>📊 Sales Growth: 25%</p>
+      <p>📱 Mobile Users: 70%</p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

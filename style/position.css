@@ -1,0 +1,16 @@
+.position-box{
+position:relative;
+height:200px;
+background:#ddd;
+border-radius:10px;
+}
+
+.absolute-box{
+position:absolute;
+top:50px;
+left:50px;
+background:#ef4444;
+color:white;
+padding:15px;
+border-radius:6px;
+}

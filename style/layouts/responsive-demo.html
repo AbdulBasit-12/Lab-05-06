@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Demo</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #eef2f3, #dfe9f3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            padding: 25px;
+            border-radius: 15px;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            transition: 0.3s;
+            text-decoration: none;
+            display: block;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+        }
+
+        .box1 { background: #ff6b6b; }
+        .box2 { background: #4ecdc4; }
+        .box3 { background: #1a535c; }
+        .box4 { background: #ffa600; }
+        .box5 { background: #6a4c93; }
+        .box6 { background: #1982c4; }
+    </style>
+</head>
+
+<body>
+
+<h1>Responsive Design Demo</h1>
+
+<div class="container">
+
+    <a href="magazine-float.html" class="box box1">Magazine</a>
+
+    <a href="holy-grail-comparison.html" class="box box2">Holy Grail</a>
+
+    <a href="dashboard-grid.html" class="box box3">Dashboard</a>
+
+    <a href="portfolio-mixed.html" class="box box4">Portfolio</a>
+
+    <a href="responsive-demo.html" class="box box5">Refresh Page</a>
+
+    <a href="../../index.html" class="box box6">Back to Home</a>
+
+</div>
+
+</body>
+</html>

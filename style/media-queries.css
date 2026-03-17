@@ -1,0 +1,44 @@
+/* Dark Mode */
+
+@media (prefers-color-scheme: dark){
+body{
+background:#111827;
+color:white;
+}
+
+.card{
+background:#1f2937;
+color:white;
+}
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce){
+*{
+animation:none;
+transition:none;
+}
+}
+
+/* High Contrast */
+
+@media (prefers-contrast: more){
+body{
+background:black;
+color:white;
+}
+}
+
+/* Print */
+
+@media print{
+nav, footer{
+display:none;
+}
+
+body{
+background:white;
+color:black;
+}
+}
