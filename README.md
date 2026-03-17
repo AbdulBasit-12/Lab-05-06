@@ -1,3 +1,4 @@
+
 Web Technologies Lab 05 & 06
 
 This project demonstrates CSS layout techniques:
@@ -9,3 +10,4 @@ Flexbox
 Grid
 Media Queries
 Responsive Design
+
